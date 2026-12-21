@@ -1,11 +1,15 @@
-import VideoPlayer from "./VideoPlayer"
-import URLBox from "./URLBox"
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "../pages/Home";
+import Player from "../pages/Player";
 
 export default function App() {
   return (
-    <div>
-      <URLBox />
-      
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/player" element={<Player />} />
+      </Routes>
+
+    </BrowserRouter>
   )
 }
